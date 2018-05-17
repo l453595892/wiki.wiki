@@ -1,3 +1,7 @@
+## Golang 学习
+
+- [GO语言圣经](https://www.kancloud.cn/hartnett/gopl-zh/126045)
+
 ## Golang 第三方库
 
 - json解析用于json操作而不是转为对象操作 [gabs](https://github.com/Jeffail/gabs)
