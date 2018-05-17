@@ -1,3 +1,5 @@
+## 什么是kubernetes
+
 ## 使用rke安装kubernetes
 
-- 一个简单的k8s部署方案 [kre](https://github.com/rancher/rke)
+- 由docker/Rancher剥离出来的k8s集群快速安装程序 [kre](https://github.com/rancher/rke)
