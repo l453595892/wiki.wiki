@@ -1,7 +1,7 @@
 ## Golang 学习
 
 - [GO语言圣经](https://www.kancloud.cn/hartnett/gopl-zh/126045)
-- [openID认证流程](https://github.com/coreos/go-oidc)
+- [使用openID编写认证服务器](https://github.com/coreos/go-oidc)
 
 ## Golang 第三方库
 
