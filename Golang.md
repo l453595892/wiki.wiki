@@ -7,3 +7,8 @@
 
 - json解析用于json操作而不是转为对象操作 [gabs](https://github.com/Jeffail/gabs)
 - 用于golang的docker-api [Docker-Client](https://github.com/fsouza/go-dockerclient)
+
+## Orm库
+
+- 其中[beego orm](https://github.com/astaxie/beego/tree/master/orm)是beego自带的orm框架库，统计star数的时候是按beego的star数统计的（beego之前还有一个数据库框架 beedb，由于谢大在2014年就未在维护此库，所以没有出现在我的统计列表中）
+- 而[sqlx](https://github.com/jmoiron/sqlx)和[xorm](https://github.com/go-xorm/xorm)则是实际开发中最多使用的Go数据库框架库。xorm也有一个定制增强版[xormplus/xorm](https://github.com/xormplus/xorm)，使得xorm支持sql模板和类mybatis的sql配置，支持动态sql，支持嵌套事务，支持类似Java中Spring的事务传播机制。同时它和xorm一样内置支持SQL Builder。
