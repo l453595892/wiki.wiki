@@ -5,6 +5,7 @@
 - 由docker/Rancher剥离出来的k8s集群快速安装程序: [kre](https://github.com/rancher/rke)
 - 由kubedam安装kubernetes1.10版本: [kubententes-kubedam-1.10](https://blog.frognew.com/2018/03/kubeadm-install-kubernetes-1.10.html)
 - 二进制安装kubernetes1.6,1.8及以上版本: [kubernetes-1.6,1.8up](https://jimmysong.io/kubernetes-handbook/practice/install-kubernetes-on-centos.html)
+- [ansible-playbook部署kubernetes集群](https://github.com/gjmzj/kubeasz)
 
 ## Envoy
 
