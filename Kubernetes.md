@@ -14,3 +14,7 @@
 ## Kubernetes源码导读
 
 -[kube-proxy 1.10版本(更新关注)](https://segmentfault.com/a/1190000015379277#articleHeader3)
+
+## 宋净超解答NativeCloud&Kubernets
+
+- [一个开源社区大神专门帮小白菜解答的地方，提了一般都有人回答](https://github.com/rootsongjc/qa)
