@@ -8,7 +8,7 @@
 
 - json解析用于json操作而不是转为对象操作 [gabs](https://github.com/Jeffail/gabs)
 - 用于golang的docker-api [Docker-Client](https://github.com/fsouza/go-dockerclient)
-- [covert JSON to GOStruct](https://mholt.github.io/json-to-go/)
+- [convert JSON to GOStruct](https://mholt.github.io/json-to-go/)
 
 ## Orm库
 
