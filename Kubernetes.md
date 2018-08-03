@@ -18,3 +18,9 @@
 ## 宋净超解答NativeCloud&Kubernets
 
 - [一个开源社区大神专门帮小白菜解答的地方，提了一般都有人回答](https://github.com/rootsongjc/qa)
+
+## 监控
+
+- [prometheus 新手入门](https://github.com/KeKe-Li/micro-Services-Tutorial/blob/master/src/chapter01/01.0.md)
+
+## 日志
