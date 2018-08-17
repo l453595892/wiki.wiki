@@ -9,6 +9,7 @@
 - json解析用于json操作而不是转为对象操作 [gabs](https://github.com/Jeffail/gabs)
 - 用于golang的docker-api [Docker-Client](https://github.com/fsouza/go-dockerclient)
 - [convert JSON to GOStruct](https://mholt.github.io/json-to-go/)
+- [Cobra是一个库，其提供简单的接口来创建强大现代的CLI接口，类似于git或者go工具](Cobra是一个库，其提供简单的接口来创建强大现代的CLI接口，类似于git或者go工具)
 
 ## Orm库
 
