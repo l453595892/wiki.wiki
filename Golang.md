@@ -3,6 +3,7 @@
 - [Golang学习室](https://www.kancloud.cn/digest/batu-go/153521)
 - [GO语言圣经](https://www.kancloud.cn/hartnett/gopl-zh/126045)
 - [使用openID编写认证服务器](https://github.com/coreos/go-oidc)
+- [Golang tutorial series](https://golangbot.com/learn-golang-series/)
 
 ## Golang 第三方库
 
