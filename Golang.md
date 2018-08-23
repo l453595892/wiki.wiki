@@ -28,4 +28,5 @@
 
 ## golang微服务
 
+- [go-kit](https://github.com/go-kit/kit)用于golang微服务
 - [用于go-kit的代码生成器](https://github.com/kujtimiihoxha/kit)
